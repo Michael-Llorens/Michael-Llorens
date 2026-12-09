@@ -19,7 +19,7 @@ Xàtiva (Valencia) · Disponibilidad inmediata · Presencial, híbrido o remoto
 Soy Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y en Desarrollo de Aplicaciones Web (DAW). Desde agosto de 2023 trabajo como freelance, y desde septiembre de 2026 con mi marca **MetaLogic**, haciendo webs y software de gestión a medida para negocios locales.
 
 - Aplicación de facturación que usan 4 clientes (un autónomo del taxi, una empresa de construcción y dos empresas de carpintería metálica).
-- Gestor de mesas para hostelería (Electron, React, TypeScript y SQLite): una versión anterior se usa en un restaurante desde octubre de 2026 y la versión 3 está en pruebas.
+- Gestor de mesas para hostelería (Electron, React, TypeScript y SQLite): en uso en dos clientes (versión anterior); versión actual en pruebas.
 - Proyecto de fin de ciclo del DAW: web de pedidos y gestión para un restaurante, adaptada a un restaurante real y en uso.
 - Prácticas en **Beply** (web corporativa con Vue 3 y Astro y migración de páginas de Nuxt a Astro, marzo–mayo 2026) y en **Ecommalia** (desarrollo web, marzo–agosto 2025).
 
@@ -39,7 +39,7 @@ Los proyectos de clientes son privados. Abajo los explico como casos anónimos y
 | Proyecto | Qué resuelve | Tecnologías | Estado |
 |---|---|---|---|
 | **Aplicación de facturación** | Facturación para pequeños negocios | Vue 3, Vitest | La usan 4 clientes |
-| **Gestor de mesas para hostelería** | Mesas, pedidos, productos y roles: el PC de barra es el sistema central y los móviles de los camareros (Android, como app web) se conectan por la WiFi del local. 154 pruebas unitarias con el runner de Node.js y pruebas end-to-end con Electron real, hechas con asistencia de IA (Claude Code) | Electron, React, TypeScript, SQLite | Versión anterior en uso en un restaurante desde octubre de 2026; versión 3 en pruebas |
+| **Gestor de mesas para hostelería** | Mesas, pedidos, productos y roles: el PC de barra es el sistema central y los móviles de los camareros (Android, como app web) se conectan por la WiFi del local. 154 pruebas unitarias con el test runner de Node.js, hechas con asistencia de IA | Electron, React, TypeScript, SQLite | En uso en dos clientes (versión anterior); versión actual en pruebas |
 | **Generador de presupuestos para carpintería** | Presupuestos para una carpintería | Vue 3 | — |
 | **Webs para negocios locales** | Webs con contacto directo | Astro, Vercel | En producción |
 
