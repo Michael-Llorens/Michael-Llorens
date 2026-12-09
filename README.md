@@ -19,8 +19,9 @@ Xàtiva (Valencia) · Disponibilidad inmediata · Presencial, híbrido o remoto
 Soy Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y en Desarrollo de Aplicaciones Web (DAW). Desde agosto de 2023 trabajo como freelance, y desde septiembre de 2026 con mi marca **MetaLogic**, haciendo webs y software de gestión a medida para negocios locales.
 
 - Aplicación de facturación que usan 4 clientes (un autónomo del taxi, una empresa de construcción y dos empresas de carpintería metálica).
-- Gestor de mesas para hostelería que mis clientes usan: en producción en un restaurante desde octubre de 2026.
-- Prácticas en **Beply** (desarrollo web full stack, marzo–mayo 2026) y en **Ecommalia** (desarrollo web, marzo–agosto 2025).
+- Gestor de mesas para hostelería (aplicación de escritorio con Electron, React y TypeScript): en uso en dos clientes (versión anterior); versión actual en pruebas.
+- Proyecto de fin de ciclo del DAW: web de pedidos y gestión para un restaurante, adaptada a un restaurante real y en uso.
+- Prácticas en **Beply** (web corporativa con Vue 3 y Astro y migración de páginas de Nuxt a Astro, marzo–mayo 2026) y en **Ecommalia** (desarrollo web, marzo–agosto 2025).
 
 Los proyectos de clientes son privados. Abajo los explico como casos anónimos y enlazo solo el código público.
 
@@ -31,23 +32,27 @@ Los proyectos de clientes son privados. Abajo los explico como casos anónimos y
 **Bases de datos:** MySQL · PostgreSQL · MongoDB · Firebase
 **Calidad y despliegue:** Vitest · Playwright · GitHub Actions · Git · Docker · Vercel
 **CMS y otros:** WordPress · PrestaShop · Electron · Odoo
-**Formación DAM:** Java · Kotlin · Android · Spring Boot · Hibernate · Python · C++ · Qt
+**Formación DAM:** Java · Android · Spring Boot · Hibernate · Python · C++ · Qt
 
 ## Proyectos con clientes reales (código privado)
 
 | Proyecto | Qué resuelve | Tecnologías | Estado |
 |---|---|---|---|
 | **Aplicación de facturación** | Facturación para pequeños negocios | Vue 3, Vitest | La usan 4 clientes |
-| **Gestor de mesas para hostelería** | Mesas, pedidos, productos y roles: PC de barra y móviles Android de camareros sincronizados en tiempo real por WiFi local. 61/61 tests automáticos y 2 end-to-end | Electron, Android | En producción en un restaurante desde octubre de 2026 |
-| **Web y pedidos online para un restaurante** | Carta digital, pedidos online y panel de administración | Next.js, React, TypeScript, MongoDB, Tailwind CSS; tests con Vitest y Playwright e integración continua con GitHub Actions | Parte pública en producción |
+| **Gestor de mesas para hostelería** | Aplicación de escritorio para gestionar mesas, pedidos, productos y roles. 154 pruebas unitarias con el test runner de Node.js, hechas con asistencia de IA | Electron, React, TypeScript | En uso en dos clientes (versión anterior); versión actual en pruebas |
 | **Generador de presupuestos para carpintería** | Presupuestos para una carpintería | Vue 3 | — |
 | **Webs para negocios locales** | Webs con contacto directo | Astro, Vercel | En producción |
+
+## Proyecto de fin de ciclo (código privado)
+
+| Proyecto | Qué resuelve | Tecnologías | Estado |
+|---|---|---|---|
+| **Gestión para un restaurante** (DAW) | Carta digital, pedidos online y panel de gestión (mesas, cocina y productos) | Next.js, React, TypeScript, MongoDB, Tailwind CSS; Vitest, Playwright, GitHub Actions y Docker | Adaptado a un restaurante real, en uso |
 
 ## Proyectos de formación (código público)
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [GoodFood](https://github.com/Michael-Llorens/GoodFood) | App Android para compartir recetas, con login de Google e información nutricional de Open Food Facts | Kotlin, Firebase |
 | [Venta de entradas de cine](https://github.com/Michael-Llorens/Pryecte_Cine_Servlets) | Arquitectura cliente-servidor con sockets, hilos y compras concurrentes | Java |
 | [Juego de robots en Odoo](https://github.com/Michael-Llorens/Robot-game-in-odoo) | Módulo propio de Odoo con modelos, herencia de res.partner y tareas programadas | Python, Odoo, PostgreSQL |
 | [Juego de las bolas](https://github.com/Michael-Llorens/QT-balls-game) | Juego de escritorio con detección de colisiones | C++, Qt |
