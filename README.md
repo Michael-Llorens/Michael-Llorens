@@ -41,7 +41,7 @@ Los proyectos de clientes son privados. Abajo los explico como casos anónimos y
 | **Gestor de mesas para hostelería** | Mesas, pedidos, productos y roles: PC de barra y móviles Android de camareros sincronizados en tiempo real por WiFi local. 61/61 tests automáticos y 2 end-to-end | Electron, Android | En producción en un restaurante desde octubre de 2026 |
 | **Web y pedidos online para un restaurante** | Carta digital, pedidos online y panel de administración | Next.js, React, TypeScript, MongoDB, Tailwind CSS; tests con Vitest y Playwright e integración continua con GitHub Actions | Parte pública en producción |
 | **Generador de presupuestos para carpintería** | Presupuestos para una carpintería | Vue 3 | — |
-| **Webs para negocios locales** | Webs con contacto directo | Astro, WordPress, PrestaShop, Vercel | En producción |
+| **Webs para negocios locales** | Webs con contacto directo | Astro, Vercel | En producción |
 
 ## Proyectos de formación (código público)
 
