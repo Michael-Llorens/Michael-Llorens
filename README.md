@@ -37,20 +37,20 @@ Los proyectos de clientes son privados. Abajo los explico como casos anónimos y
 
 | Proyecto | Qué resuelve | Tecnologías | Estado |
 |---|---|---|---|
-| **Aplicación de facturación** | Facturas, series, rectificativas y PDF desde el móvil, la tablet o el ordenador | Vue 3, Vite, PWA, Vitest | En uso por 4 clientes |
+| **Aplicación de facturación** | Facturación para pequeños negocios | Vue 3, Vitest | 4 clientes la usan a diario |
 | **Gestor de mesas para hostelería** | Mesas, pedidos, productos y roles: PC de barra y móviles Android de camareros sincronizados en tiempo real por WiFi local. 61/61 tests automáticos y 2 end-to-end | Electron, Android | En producción en un restaurante desde octubre de 2026 |
-| **Web y pedidos online para un restaurante** | Carta digital, pedidos con pago, vista de cocina y panel de administración | Next.js, React, TypeScript, MongoDB, Stripe, Tailwind CSS; tests con Vitest y Playwright e integración continua con GitHub Actions | Parte pública en producción |
-| **Generador de presupuestos para carpintería** | Catálogo con cálculo de precios por m² y opciones | Vue 3, Zod, Vercel | — |
-| **Webs para negocios locales** | Webs rápidas con SEO local y contacto directo | Astro, WordPress, PrestaShop, Vercel | En producción |
+| **Web y pedidos online para un restaurante** | Carta digital, pedidos online y panel de administración | Next.js, React, TypeScript, MongoDB, Tailwind CSS; tests con Vitest y Playwright e integración continua con GitHub Actions | Parte pública en producción |
+| **Generador de presupuestos para carpintería** | Presupuestos para una carpintería | Vue 3 | — |
+| **Webs para negocios locales** | Webs con contacto directo | Astro, WordPress, PrestaShop, Vercel | En producción |
 
 ## Proyectos de formación (código público)
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [GoodFood](https://github.com/Michael-Llorens/GoodFood) | App Android para compartir recetas, con login de Google e información nutricional de Open Food Facts | Kotlin, Firebase |
-| [Venta de entradas de cine](https://github.com/Michael-Llorens/Pryecte_Cine_Servlets) | Arquitectura cliente-servidor con sockets, hilos y compras concurrentes | Java |
-| [Juego de robots en Odoo](https://github.com/Michael-Llorens/Robot-game-in-odoo) | Módulo propio de Odoo con modelos, herencia de res.partner y tareas programadas | Python, Odoo, PostgreSQL |
-| [Juego de las bolas](https://github.com/Michael-Llorens/QT-balls-game) | Juego de escritorio con detección de colisiones | C++, Qt |
+| [GoodFood](https://github.com/Michael-Llorens/GoodFood) | App Android de recetas | Kotlin, Firebase |
+| [Venta de entradas de cine](https://github.com/Michael-Llorens/Pryecte_Cine_Servlets) | Sistema de venta de entradas | Java, Servlets |
+| [Juego de robots en Odoo](https://github.com/Michael-Llorens/Robot-game-in-odoo) | Módulo propio de Odoo | Python, Odoo |
+| [Juego de las bolas](https://github.com/Michael-Llorens/QT-balls-game) | Juego de escritorio | C++, Qt |
 
 ## Formación
 
